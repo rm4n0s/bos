@@ -1,5 +1,9 @@
 # Bowl of Scenes
 
+<p align="center">
+  <img src="docs/logo.svg" width="160" alt="The logo of Bowl of Scenes: a bowl with three small pictures in it">
+</p>
+
 Bowl of Scenes makes images (or video, or 3D models) in bulk. You keep reusable pieces of prompt in **groups** (characters, poses, places, styles), write a one-line **command** that combines them, and the server runs every combination as a **job** on one or more [ComfyUI](https://github.com/comfyanonymous/ComfyUI) servers.
 
 ```
